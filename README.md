@@ -1,26 +1,10 @@
-<img align="left" width="400" src="bmo.svg" alt="ASCII art of BMO with headphones on, eyes closed">
+<img align="left" width="380" src="bmo.svg" alt="ASCII art of BMO with headphones on, eyes closed">
 
 <br>
 
-### hey, i'm mustansir
-
-one line about what you do goes here
-
-**working on**<br>
-project name, and what it does
-
-**learning**<br>
-something new
-
-**listening to**<br>
-an album or artist
-
-**projects**<br>
-project one · short description<br>
-project two · short description<br>
-project three · short description
-
-**find me**<br>
-website · email · socials
+<picture><source media="(prefers-color-scheme: light)" srcset="intro-light.svg"><img src="intro-dark.svg" alt="hey, i'm mustansir. obsessed with learning. working on simpian ai. projects:"></picture><br>
+<a href="https://github.com/MustansirAbdullah/waigdt-Minimalist-new-tab-todo-list"><picture><source media="(prefers-color-scheme: light)" srcset="waigdt-light.svg"><img src="waigdt-dark.svg" alt="waigdt: a new tab for today's tasks"></picture></a><br>
+<a href="https://github.com/MustansirAbdullah/simpian-smartphones"><picture><source media="(prefers-color-scheme: light)" srcset="simpian-light.svg"><img src="simpian-dark.svg" alt="simpian: an ai assistant that knows your role"></picture></a><br>
+<a href="https://github.com/MustansirAbdullah/greencrate"><picture><source media="(prefers-color-scheme: light)" srcset="greencrate-light.svg"><img src="greencrate-dark.svg" alt="greencrate: groceries cheaper near expiry"></picture></a>
 
 <br clear="left">
